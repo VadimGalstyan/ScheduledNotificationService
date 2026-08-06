@@ -1,0 +1,14 @@
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\bin\Debug\net8.0\Notification.Domain.deps.json
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\bin\Debug\net8.0\Notification.Domain.runtimeconfig.json
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\bin\Debug\net8.0\Notification.Domain.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\bin\Debug\net8.0\Notification.Domain.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.csproj.AssemblyReference.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.AssemblyInfoInputs.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.AssemblyInfo.cs
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\refint\Notification.Domain.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\Notification.Domain.genruntimeconfig.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Domain\obj\Debug\net8.0\ref\Notification.Domain.dll

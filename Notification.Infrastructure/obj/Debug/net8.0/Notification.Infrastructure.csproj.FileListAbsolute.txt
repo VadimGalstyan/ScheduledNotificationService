@@ -1,0 +1,17 @@
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Infrastructure.deps.json
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Infrastructure.runtimeconfig.json
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Infrastructure.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Infrastructure.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Domain.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\bin\Debug\net8.0\Notification.Domain.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.AssemblyInfo.cs
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notifica.A820A050.Up2Date
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\refint\Notification.Infrastructure.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.genruntimeconfig.cache
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\ref\Notification.Infrastructure.dll
