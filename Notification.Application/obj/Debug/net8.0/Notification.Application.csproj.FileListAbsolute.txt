@@ -17,3 +17,4 @@ C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Application\bin
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Application\bin\Debug\net8.0\Notification.Domain.pdb
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Application\bin\Debug\net8.0\Notification.Infrastructure.pdb
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Application\obj\Debug\net8.0\Notifica.1404CAA7.Up2Date
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Application\obj\Debug\net8.0\Notification.Application.sourcelink.json

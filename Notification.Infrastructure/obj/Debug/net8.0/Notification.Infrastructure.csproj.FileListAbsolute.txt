@@ -15,3 +15,4 @@ C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.pdb
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.genruntimeconfig.cache
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\ref\Notification.Infrastructure.dll
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.Infrastructure\obj\Debug\net8.0\Notification.Infrastructure.sourcelink.json

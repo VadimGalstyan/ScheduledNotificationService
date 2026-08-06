@@ -159,3 +159,4 @@ C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.API\obj\Debug\n
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.API\obj\Debug\net8.0\ref\Notification.API.dll
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.API\bin\Debug\net8.0\Notification.Application.dll
 C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.API\bin\Debug\net8.0\Notification.Application.pdb
+C:\Users\Vadim\Desktop\ScheduledNotificationService\Notification.API\obj\Debug\net8.0\Notification.API.sourcelink.json
